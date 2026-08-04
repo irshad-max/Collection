@@ -1,0 +1,69 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.containers {
+  height: 400px;
+  width: 400px;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.Logo {
+  margin: 0px;
+  height: 100px;
+  width: 150px;
+  border: 1px solid black;
+  border-radius: 10px;
+  transform: translateY(-30px);
+}
+
+.welcome_greeting {
+  margin: 0px;
+  height: 15px;
+  width: 80px;
+  border: 1px solid black;
+  text-align: center;
+  border-radius: 10px;
+  transform: translateY(-23px) translateX(-35px);
+}
+
+.welcome_greeting p {
+  margin: 2px;
+  font-size: 10px;
+}
+
+.text {
+  margin: 0px;
+  transform: translateY(-10px);
+  font-size: 25px;
+}
+
+.text1 {
+  margin: 0px;
+  padding: 0px;
+  font-size: 13px;
+  transform: translateY(-10px);
+}
+
+.Form input {
+  margin: 0px 0px 5px 0px;
+  border-radius: 10px;
+  height: 22px;
+  width: 200px;
+  border:1px solid rgb(189, 182, 182);
+}
+
+.text2 {
+  margin: 0px;
+  transform: translateY(20px);
+}
