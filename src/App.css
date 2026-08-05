@@ -7,8 +7,9 @@ body {
   height: 100vh;
 }
 
-.containers {
-  height: 400px;
+/* Login page */
+.Login_containers {
+  height: 500px;
   width: 400px;
   border: 1px solid black;
   display: flex;
@@ -60,10 +61,56 @@ body {
   border-radius: 10px;
   height: 22px;
   width: 200px;
-  border:1px solid rgb(189, 182, 182);
+  border: 1px solid rgb(189, 182, 182);
 }
 
 .text2 {
   margin: 0px;
   transform: translateY(20px);
+}
+
+/* Register page */
+.Registr_containers {
+  height: 500px;
+  width: 400px;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+/* forgot page  */
+.forgot_containers {
+  height: 350px;
+  width: 400px;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+.Form input[type="file"] {
+  display: none;
+}
+.Profile_photo div {
+  height: 35px;
+  width: 50px;
+  border: 1px solid rgb(189, 182, 182);
+  border-radius: 10px;
+}
+.Forgot_Form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.Forgot_Form input {
+  margin: 0px 0px 5px 0px;
+  border-radius: 10px;
+  height: 22px;
+  width: 200px;
+  border: 1px solid rgb(189, 182, 182);
 }
