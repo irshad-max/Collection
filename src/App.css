@@ -9,9 +9,9 @@ body {
 
 /* Login page */
 .Login_containers {
-  height: 500px;
-  width: 400px;
-  border: 1px solid black;
+  height: 700px;
+  width: 600px;
+  border: 3px solid rgb(0, 0, 0);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -21,21 +21,35 @@ body {
 
 .Logo {
   margin: 0px;
-  height: 100px;
-  width: 150px;
-  border: 1px solid black;
+  height: 210px;
+  width: 250px;
+  transform: translateY(-110px);
+  border:2px solid rgb(166, 0, 255);
+  border-top: none;
+  border-bottom: none;
   border-radius: 10px;
-  transform: translateY(-30px);
+}
+
+.Logo img {
+  height: 210px;
+  width: 250px;
+  object-fit: cover;
+  border-radius: 10px;
 }
 
 .welcome_greeting {
   margin: 0px;
-  height: 15px;
-  width: 80px;
-  border: 1px solid black;
+  height: 25px;
+  width: 100px;
+  border: 1px solid rgb(177, 110, 219);
   text-align: center;
+  align-content: center;
   border-radius: 10px;
-  transform: translateY(-23px) translateX(-35px);
+  transform: translateY(-90px) translateX(-55px);
+  background-color: rgb(202, 196, 244);
+  color: rgb(109, 64, 191);
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
 }
 
 .welcome_greeting p {
@@ -45,34 +59,54 @@ body {
 
 .text {
   margin: 0px;
-  transform: translateY(-10px);
-  font-size: 25px;
+  transform: translateY(-85px);
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.text span {
+  margin: 0px;
+  color: #e67e22;
 }
 
 .text1 {
   margin: 0px;
   padding: 0px;
-  font-size: 13px;
-  transform: translateY(-10px);
+  font-size: 16px;
+  transform: translateY(-85px);
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(46, 47, 48);
 }
-
+.Form {
+  height: 100px;
+  width: 200px;
+  transform: translateY(-60px) translateX(-30px);
+}
 .Form input {
   margin: 0px 0px 5px 0px;
   border-radius: 10px;
-  height: 22px;
-  width: 200px;
+  height: 29px;
+  width: 250px;
   border: 1px solid rgb(189, 182, 182);
 }
-
+.Form label {
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(30, 30, 31);
+  transform: translateY(-800px);
+}
 .text2 {
   margin: 0px;
   transform: translateY(20px);
 }
+.text3 {
+  margin: 0px;
+  transform: translateY(100px);
+}
 
 /* Register page */
 .Registr_containers {
-  height: 500px;
-  width: 400px;
+  height: 700px;
+  width: 600px;
   border: 1px solid black;
   display: flex;
   flex-direction: column;
@@ -83,8 +117,8 @@ body {
 
 /* forgot page  */
 .forgot_containers {
-  height: 350px;
-  width: 400px;
+  height: 630px;
+  width: 500px;
   border: 1px solid black;
   display: flex;
   flex-direction: column;
@@ -106,11 +140,50 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  transform: translateY(-80px);
 }
 .Forgot_Form input {
   margin: 0px 0px 5px 0px;
   border-radius: 10px;
-  height: 22px;
-  width: 200px;
+  height: 29px;
+  width: 250px;
   border: 1px solid rgb(189, 182, 182);
+}
+.Forgot_Form p {
+  margin: 0px;
+  font-size: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(75, 75, 77);
+}
+.Forgot_Form p span {
+  color: #e67e22;
+}
+.text2 {
+  font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3e3d3b;
+}
+.text2 a {
+  text-decoration: none;
+  color: #3e3d3b;
+}
+.text3 {
+  font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3e3d3b;
+  transform: translateY(120px);
+}
+.text3 a {
+  text-decoration: none;
+  color: #3e3d3b;
+}
+.submit {
+  margin: 0px 0px 5px 0px;
+  border-radius: 10px;
+  height: 29px;
+  width: 250px;
+  border: none;
+  background-color: rgb(105, 87, 218);
+  color: rgb(255, 255, 255);
+  font-family: Arial, Helvetica, sans-serif;
 }

@@ -5,17 +5,17 @@ const Forgot_password = () => {
   return (
     <>
       <div className="forgot_containers">
-        <div className="Logo"></div>
+        <div className="Logo"><img src="/photo/logo.png" alt="logo" /></div>
         <div className="welcome_greeting">
           <p>Forgot Password</p>
         </div>
         <form className="Forgot_Form">
-          <label>Enter your Email for verification</label>
+          <p>Enter your <span>Email for verification</span></p>
           <br />
           <input type="email" placeholder="ENTER YOUR EMAIL" />
-          <input type="submit" value="Verify" />
+           <button className="submit">verify</button>
         </form>
-        <p>
+        <p className="text2">
           Back to Login?
           <Link to="/">Login</Link>
         </p>

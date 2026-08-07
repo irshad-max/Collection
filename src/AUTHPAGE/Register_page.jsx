@@ -4,11 +4,11 @@ const Register_page = () => {
   return (
     <>
       <div className="Registr_containers">
-        <div className="Logo"></div>
+        <div className="Logo"><img src="/photo/logo.png" alt="logo" /></div>
         <div className="welcome_greeting">
           <p>Join Baatchit</p>
         </div>
-        <p className="text">Create your Baatchit account</p>
+        <p className="text">Create your <span>Baatchit account</span></p>
         <p className="text1">Add a photo so friends know it's you</p>
         <form className="Form">
           <label htmlFor="photo" className="Profile_photo">
@@ -28,10 +28,10 @@ const Register_page = () => {
           <br />
           <input type="text" placeholder="ENTER YOUR PASSWORD" />
           <br />
-          <input type="submit" value="Create Account" />
+          <button className="submit">Create your Baatchit account</button>
           <br />
         </form>
-        <p className="text2">
+        <p className="text3">
           Already on Baatchit?<Link to="/">Sign in</Link>
         </p>
       </div>

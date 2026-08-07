@@ -5,11 +5,15 @@ const Login_page = () => {
   return (
     <>
       <div className="Login_containers">
-        <div className="Logo"></div>
+        <div className="Logo">
+          <img src="/photo/logo.png" alt="logo" />
+        </div>
         <div className="welcome_greeting">
           <p>Welcome back</p>
         </div>
-        <p className="text">Sign in to Baatchit</p>
+        <p className="text">
+          Sign in to <span>Baatchit</span>
+        </p>
         <p className="text1">
           Pick up right where you left off with
           <br />
@@ -24,13 +28,21 @@ const Login_page = () => {
           <br />
           <input type="text" placeholder="ENTER YOUR PASSWORD" />
           <br />
-          <input type="submit" value="Login" />
+         <button className="submit">Login</button>
           <br />
         </form>
         <p className="text2">
-          New to Baatchit?<Link to="/register">Sign up</Link>
+          New to Baatchit?
+          <Link to="/register" className="a">
+            Sign up
+          </Link>
         </p>
-        <p className="text2">forgot password?<Link to="/forgot">Reset</Link></p>
+        <p className="text2">
+          forgot password?
+          <Link to="/forgot" className="a">
+            Reset
+          </Link>
+        </p>
       </div>
     </>
   );
