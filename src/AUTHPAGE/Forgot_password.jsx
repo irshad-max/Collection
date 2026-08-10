@@ -6,7 +6,7 @@ const Forgot_password = () => {
     <>
       <div className="forgot_containers">
         <div className="Logo"><img src="/photo/logo.png" alt="logo" /></div>
-        <div className="welcome_greeting">
+        <div className="welcome_greeting_card">
           <p>Forgot Password</p>
         </div>
         <form className="Forgot_Form">
@@ -15,7 +15,7 @@ const Forgot_password = () => {
           <input type="email" placeholder="ENTER YOUR EMAIL" />
            <button className="submit">verify</button>
         </form>
-        <p className="text2">
+        <p className="link">
           Back to Login?
           <Link to="/">Login</Link>
         </p>

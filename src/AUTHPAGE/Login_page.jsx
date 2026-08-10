@@ -1,46 +1,70 @@
 import { useForm } from "react-hook-form";
 import { Link } from "react-router-dom";
 const Login_page = () => {
-  const { register, handlesubmit } = useForm();
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm();
+  const onSubmit = (data) =>console.log(data);
   return (
     <>
       <div className="Login_containers">
         <div className="Logo">
           <img src="/photo/logo.png" alt="logo" />
         </div>
-        <div className="welcome_greeting">
+        <div className="welcome_greeting_card">
           <p>Welcome back</p>
         </div>
-        <p className="text">
+        <p className="greeting_text">
           Sign in to <span>Baatchit</span>
         </p>
-        <p className="text1">
-          Pick up right where you left off with
-          <br />
-          your circle
-        </p>
-        <form className="Form">
+        <form className="Form" onSubmit={handleSubmit(onSubmit)}>
           <label>Username</label>
           <br />
-          <input type="text" placeholder="ENTER YOUR EMAIL" />
+          <input
+            type="text"
+            {...register("email", {
+              required: "Email is required",
+              pattern: {
+                value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
+                message: "Invalid email address",
+              },
+              maxLength: 30,
+              minLength: 3,
+            })}
+            placeholder="ENTER YOUR EMAIL"
+          />
+          {errors.email && (
+            <span className="error">{errors.email.message}</span>
+          )}
           <br />
           <label>Password</label>
           <br />
-          <input type="text" placeholder="ENTER YOUR PASSWORD" />
+          <input
+            type="text"
+            {...register("password", {
+              required: "Password is required",
+            })}
+            placeholder="ENTER YOUR PASSWORD"
+          />
+          {errors.password && (
+            <span className="error">{errors.password.message}</span>
+          )}
           <br />
-         <button className="submit">Login</button>
+          <p className="Forgot_pass">
+            <Link to="/forgot" className="a">
+              forgot password?
+            </Link>
+          </p>
+          <br />
+          <button className="submit">Login</button>
           <br />
         </form>
-        <p className="text2">
+        <p className="link">
           New to Baatchit?
           <Link to="/register" className="a">
             Sign up
-          </Link>
-        </p>
-        <p className="text2">
-          forgot password?
-          <Link to="/forgot" className="a">
-            Reset
           </Link>
         </p>
       </div>
