@@ -1,12 +1,23 @@
 import { useForm } from "react-hook-form";
 import { Link } from "react-router-dom";
+import axios from "axios";
 const Register_page = () => {
   const {
     register,
     handleSubmit,
     formState: { errors },
   } = useForm();
-  const onSubmit = (data) => console.log(data);
+  const onSubmit = async (data) => {
+    try {
+        const response = await axios.post(
+          "https://talksy-09lk.onrender.com/register",
+          data,
+        );
+      console.log(response.data);
+    } catch (error) {
+      console.log(error);
+    }
+  };
   return (
     <>
       <div className="Registr_containers">
@@ -21,7 +32,7 @@ const Register_page = () => {
         </p>
         <form className="Form" onSubmit={handleSubmit(onSubmit)}>
           <label htmlFor="photo" className="Profile_photo">
-            <div></div>
+            <div>🤖</div>
           </label>
           <input type="file" id="photo" />
           <br />
@@ -31,6 +42,9 @@ const Register_page = () => {
             type="text"
             {...register("name", {
               required: "Username is required",
+              minLength: 2,
+              maxLength: 100,
+              message: "Username must be between 2 and 100 characters",
             })}
             placeholder="ENTER YOUR USERNAME"
           />
@@ -58,6 +72,14 @@ const Register_page = () => {
             type="text"
             {...register("password", {
               required: "Password is required",
+              minLength: 8,
+              maxLength: 15,
+              pattern: {
+                value:
+                  /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,15}$/,
+                message:
+                  "Password must contain at least one lowercase letter, one uppercase letter, one number, and one special character",
+              },
             })}
             placeholder="ENTER YOUR PASSWORD"
           />
